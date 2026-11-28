@@ -1,0 +1,26 @@
+# Trivy findings that do not apply to this project.
+#
+# Read by the Trivy scans in .github/workflows/trivy.yml and
+# .github/workflows/docker.yml. One ID per line; the reason is above it.
+#
+# All three entries below are the same false positive. The container image
+# installs setuptools 84.x. Trivy still reports "setuptools 70.3.0" because
+# pip ships a parts list of its own bundled libraries
+# (site-packages/pip/_vendor/bom.cdx.json) and that list names
+# setuptools 70.3.0. The only part of setuptools that pip bundles is
+# pkg_resources. Each advisory concerns a different setuptools file, which
+# is not in the image at that version.
+#
+# Remove an entry when pip's parts list no longer names an affected
+# setuptools version, or if this project ever pins setuptools below the
+# fixed version.
+
+# setuptools/package_index.py (path traversal in the package index client).
+CVE-2025-47273
+
+# setuptools/_distutils/filelist.py (building a source package on macOS
+# file systems).
+CVE-2026-59890
+
+# setuptools/wheel.py (installing a legacy wheel on Windows).
+GHSA-xmj3-9gf7-h52w
