@@ -69,6 +69,14 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     # Ensure /app source tree is importable (defense-in-depth alongside pip install)
     PYTHONPATH=/app
 
+# Apply the Debian security updates published since the base image was
+# built, and bring the base image's own pip up to date. (The application
+# itself uses the pip inside /opt/venv, upgraded in the builder stage.)
+RUN apt-get update && \
+    apt-get upgrade -y --no-install-recommends && \
+    rm -rf /var/lib/apt/lists/* && \
+    /usr/local/bin/python -m pip install --no-cache-dir --upgrade pip
+
 # Create non-root user for security
 RUN groupadd --gid 1000 sigmalang && \
     useradd --uid 1000 --gid sigmalang --shell /bin/bash --create-home sigmalang

@@ -59,8 +59,10 @@ jobs:
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v4.4.1
         with:
+          # A released BuildKit, not the moving "master" build. Dependabot
+          # does not track this line: raise it by hand.
           driver-opts: |
-            image=moby/buildkit:master
+            image=moby/buildkit:v0.34.2
             network=host
 
       # Extract metadata for Docker
@@ -337,13 +339,18 @@ jobs:
         run: echo "short=$(echo ${{ github.sha }} | cut -c1-7)" >> "$GITHUB_OUTPUT"
 
       - name: Run Trivy vulnerability scanner
-        uses: aquasecurity/trivy-action@master
+        # Pinned to the commit of a release, so a moved tag cannot change
+        # what runs. "version" is the Trivy scanner itself.
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
+          version: v0.76.2
           image-ref: "${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:sha-${{
             steps.sha.outputs.short }}"
           format: "sarif"
           output: "trivy-results.sarif"
           severity: "CRITICAL,HIGH"
+          # Same rule as trivy.yml: list only what has a fix available.
+          ignore-unfixed: true
           exit-code: "0" # Don't fail on vulnerabilities (warn only)
 
       - name: Upload Trivy scan results
