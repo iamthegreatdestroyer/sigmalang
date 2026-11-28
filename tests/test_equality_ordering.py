@@ -5,6 +5,10 @@ Covers:
 - SemanticGlyph: comparison must give a plain bool even when the glyph
   carries an embedding array, and glyphs must work as set members.
 - WorkItem and SearchResult: all four ordering comparisons agree.
+
+The ordering tests evaluate every comparison first and assert on the
+collected results. Asserting them one after another would let a static
+checker treat the later ones as already implied by the earlier ones.
 """
 
 import heapq
@@ -19,6 +23,11 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 from sigmalang.api.types import GlyphTier, SemanticGlyph  # noqa: E402
 from sigmalang.core.parallel_processor import WorkItem  # noqa: E402
 from sigmalang.core.semantic_search import Document, SearchResult  # noqa: E402
+
+
+def _compare(a, b):
+    """Every ordering comparison of a against b: (<, <=, >, >=)."""
+    return (a < b, a <= b, a > b, a >= b)
 
 
 def _glyph(embedding=None, meaning="thing", glyph_id=1):
@@ -80,25 +89,20 @@ class TestWorkItemOrdering:
     def test_higher_priority_sorts_first(self):
         low = WorkItem(id=1, data="a", priority=0, created_at=1.0)
         high = WorkItem(id=2, data="b", priority=5, created_at=2.0)
-        assert high < low
-        assert high <= low
-        assert low > high
-        assert low >= high
+        assert _compare(high, low) == (True, True, False, False)
+        assert _compare(low, high) == (False, False, True, True)
 
     def test_older_item_first_at_equal_priority(self):
         older = WorkItem(id=1, data="a", priority=1, created_at=1.0)
         newer = WorkItem(id=2, data="b", priority=1, created_at=2.0)
-        assert older < newer
-        assert newer > older
+        assert _compare(older, newer) == (True, True, False, False)
+        assert _compare(newer, older) == (False, False, True, True)
         assert sorted([newer, older]) == [older, newer]
 
     def test_same_key_is_le_and_ge_but_not_lt_or_gt(self):
         a = WorkItem(id=1, data="a", priority=1, created_at=1.0)
         b = WorkItem(id=2, data="b", priority=1, created_at=1.0)
-        assert a <= b
-        assert a >= b
-        assert not a < b
-        assert not a > b
+        assert _compare(a, b) == (False, True, False, True)
 
     def test_heap_pops_in_scheduling_order(self):
         items = [
@@ -117,16 +121,11 @@ class TestSearchResultOrdering:
     def test_all_four_comparisons_follow_score(self):
         low = SearchResult(document=Document(id="a", text="alpha"), score=0.2)
         high = SearchResult(document=Document(id="b", text="beta"), score=0.9)
-        assert low < high
-        assert low <= high
-        assert high > low
-        assert high >= low
+        assert _compare(low, high) == (True, True, False, False)
+        assert _compare(high, low) == (False, False, True, True)
         assert max(low, high) is high
 
     def test_equal_scores(self):
         a = SearchResult(document=Document(id="a", text="alpha"), score=0.5)
         b = SearchResult(document=Document(id="b", text="beta"), score=0.5)
-        assert a <= b
-        assert a >= b
-        assert not a < b
-        assert not a > b
+        assert _compare(a, b) == (False, True, False, True)
