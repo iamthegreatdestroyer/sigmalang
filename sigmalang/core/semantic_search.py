@@ -135,6 +135,15 @@ class SearchResult:
         """Compare by score (for heap operations)."""
         return self.score < other.score
 
+    def __le__(self, other: 'SearchResult') -> bool:
+        return self.score <= other.score
+
+    def __gt__(self, other: 'SearchResult') -> bool:
+        return self.score > other.score
+
+    def __ge__(self, other: 'SearchResult') -> bool:
+        return self.score >= other.score
+
 
 @dataclass
 class SearchResults:

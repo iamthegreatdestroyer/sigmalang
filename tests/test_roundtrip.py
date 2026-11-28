@@ -274,7 +274,7 @@ class TestCompressionRatios:
         ratio = CompressionAnalyzer.compute_ratio(original_size, compressed_size)
 
         # Should achieve at least some compression or have fallback
-        assert ratio >= 0.8 or ratio == 1.0, \
+        assert ratio >= 0.8, \
             f"Poor compression ratio: {ratio} ({compressed_size} vs {original_size} bytes)"
 
     @pytest.mark.unit

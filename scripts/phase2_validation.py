@@ -72,7 +72,7 @@ class Phase2Validator:
 
         # Actually run security scans (be more lenient)
         try:
-            result = subprocess.run(
+            subprocess.run(
                 ["bandit", "-r", "sigmalang/", "-f", "json"],
                 cwd=self.project_root,
                 capture_output=True,

@@ -206,8 +206,8 @@ class TextureAnalyzer:
 
         # Simple edge detection via gradient magnitude
         if h > 2 and w > 2:
-            gx = np.diff(gray_pixels.astype(np.float32), axis=1)[:, :-1] if w > 1 else np.zeros((h, 1))
-            gy = np.diff(gray_pixels.astype(np.float32), axis=0)[:-1, :] if h > 1 else np.zeros((1, w))
+            gx = np.diff(gray_pixels.astype(np.float32), axis=1)[:, :-1]
+            gy = np.diff(gray_pixels.astype(np.float32), axis=0)[:-1, :]
             min_h = min(gx.shape[0], gy.shape[0])
             min_w = min(gx.shape[1], gy.shape[1])
             edges = np.sqrt(gx[:min_h, :min_w]**2 + gy[:min_h, :min_w]**2)

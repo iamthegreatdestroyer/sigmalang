@@ -248,8 +248,6 @@ class BufferPoolBenchmark:
         print("-" * 80)
 
         # Find pool size with best memory/performance trade-off
-        best_score = float('inf')
-
         for input_size in [102400]:  # Focus on 100KB middle case
             scores = {}
 

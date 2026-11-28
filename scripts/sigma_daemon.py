@@ -552,7 +552,6 @@ class SigmaDaemon:
                 task.last_status = TaskStatus.FAILED
                 task.last_result = {'error': str(e)}
                 task.error_count += 1
-                result = {'error': str(e)}
 
             elapsed_ms = (time.time() - start) * 1000
             task.last_run = time.time()

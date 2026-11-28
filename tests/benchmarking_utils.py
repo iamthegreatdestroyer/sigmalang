@@ -157,9 +157,7 @@ class ComparativeResult:
             return lsh_mean / hd_mean
         elif metric in [MetricType.THROUGHPUT, MetricType.ACCURACY,
                         MetricType.RECALL_AT_K, MetricType.PRECISION_AT_K]:
-            # Higher is better - ratio of hd/lsh
-            if lsh_mean == 0:
-                return float('inf')
+            # Higher is better - ratio of hd/lsh (lsh_mean == 0 returned above)
             return hd_mean / lsh_mean
         else:
             return 0.0

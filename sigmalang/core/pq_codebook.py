@@ -151,8 +151,6 @@ class ProductQuantizer:
         indices = self._rng.choice(N, size=k, replace=False)
         centroids = data[indices].copy()
 
-        distortion = 0.0
-
         for iteration in range(max_iter):
             # Assign each point to nearest centroid
             dists = self._pairwise_l2(data, centroids)

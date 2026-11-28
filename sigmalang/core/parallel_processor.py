@@ -628,11 +628,21 @@ class WorkItem(Generic[T]):
     priority: int = 0
     created_at: float = field(default_factory=time.time)
 
-    def __lt__(self, other: 'WorkItem') -> bool:
+    def _order_key(self) -> Tuple[int, float]:
         # Higher priority first, then older first
-        if self.priority != other.priority:
-            return self.priority > other.priority
-        return self.created_at < other.created_at
+        return (-self.priority, self.created_at)
+
+    def __lt__(self, other: 'WorkItem') -> bool:
+        return self._order_key() < other._order_key()
+
+    def __le__(self, other: 'WorkItem') -> bool:
+        return self._order_key() <= other._order_key()
+
+    def __gt__(self, other: 'WorkItem') -> bool:
+        return self._order_key() > other._order_key()
+
+    def __ge__(self, other: 'WorkItem') -> bool:
+        return self._order_key() >= other._order_key()
 
 
 class WorkStealingScheduler:

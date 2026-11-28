@@ -1243,7 +1243,6 @@ class SystemIntelligence:
         snapshot = self.analytics.get_snapshot()
         feedback_effectiveness = self.feedback.get_effectiveness()
 
-        health_score = 0.0
         factors = []
 
         # Cache efficiency factor (0-25 points)

@@ -77,6 +77,16 @@ class CompressionQuality(Enum):
 # CORE GLYPH STRUCTURES
 # =============================================================================
 
+def _embeddings_equal(
+    a: Optional[NDArray[np.float32]],
+    b: Optional[NDArray[np.float32]],
+) -> bool:
+    """True when both embeddings are absent or hold the same values."""
+    if a is None or b is None:
+        return a is b
+    return bool(np.array_equal(a, b))
+
+
 @dataclass(frozen=True)
 class SemanticGlyph:
     """
@@ -96,6 +106,20 @@ class SemanticGlyph:
     # Encoding properties
     binary_code: bytes         # Binary representation
     embedding: Optional[NDArray[np.float32]] = None  # Semantic embedding
+
+    def __eq__(self, other: object) -> bool:
+        # Written out because the generated dataclass comparison uses `==`
+        # on the embedding array, which gives an array instead of a bool.
+        if not isinstance(other, SemanticGlyph):
+            return NotImplemented
+        return (
+            self.glyph_id == other.glyph_id
+            and self.tier == other.tier
+            and self.semantic_category == other.semantic_category
+            and self.base_meaning == other.base_meaning
+            and self.binary_code == other.binary_code
+            and _embeddings_equal(self.embedding, other.embedding)
+        )
 
     def __hash__(self) -> int:
         return hash((self.glyph_id, self.tier))
