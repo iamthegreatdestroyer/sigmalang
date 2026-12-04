@@ -12,17 +12,13 @@ Install:
     pip install streamlit requests plotly pandas
 """
 
-import json
-import os
-import platform
 import subprocess
 import time
-from datetime import datetime, timedelta
+from datetime import timedelta
 from pathlib import Path
 
 import pandas as pd
 import plotly.express as px
-import plotly.graph_objects as go
 import requests
 import streamlit as st
 

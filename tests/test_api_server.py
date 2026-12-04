@@ -5,8 +5,7 @@ Comprehensive test suite for the REST API service.
 """
 
 import time
-from dataclasses import asdict
-from unittest.mock import MagicMock, patch
+from unittest.mock import MagicMock
 
 import numpy as np
 import pytest
@@ -30,7 +29,6 @@ from sigmalang.core.api_models import (
     EntityExtractionRequest,
     EntityExtractionResponse,
     EntityType,
-    ErrorResponse,
     ExtractedEntity,
     ExtractedRelation,
     HealthResponse,
@@ -46,7 +44,6 @@ from sigmalang.core.api_models import (
 )
 from sigmalang.core.api_server import (
     AnalogyService,
-    DecoderService,
     # Services
     EncoderService,
     EntityService,

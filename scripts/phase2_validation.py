@@ -20,7 +20,7 @@ if sys.platform == 'win32':
     except Exception:
         pass
 from datetime import datetime
-from typing import Any, Dict, List
+from typing import Any, Dict
 
 
 class Phase2Validator:

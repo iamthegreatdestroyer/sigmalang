@@ -44,11 +44,10 @@ Usage:
 
 import logging
 import time
-from dataclasses import dataclass, field
-from typing import Any, Dict, List, Optional
+from dataclasses import dataclass
+from typing import Any, Dict, Optional
 
 from .meta_token import (
-    CompressionStats,
     MetaTokenCompressor,
     get_meta_compressor,
 )

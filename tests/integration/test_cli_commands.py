@@ -30,7 +30,7 @@ from click.testing import CliRunner
 sigmalang_root = Path(__file__).parent.parent.parent
 sys.path.insert(0, str(sigmalang_root))
 
-from sigmalang.core.cli import cli, main  # noqa: E402
+from sigmalang.core.cli import cli  # noqa: E402
 
 
 @pytest.fixture

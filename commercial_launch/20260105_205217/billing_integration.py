@@ -7,7 +7,7 @@ Unified billing system integration for multiple providers.
 
 import abc
 import json
-from typing import Any, Dict, Optional
+from typing import Any, Dict
 
 
 class BillingProvider(abc.ABC):

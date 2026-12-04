@@ -9,12 +9,11 @@ Tests cover:
 - Performance and compression validation
 """
 
-import gzip
 import json
 import tempfile
 from datetime import datetime
 from pathlib import Path
-from typing import List, Tuple
+from typing import List
 
 import pytest
 

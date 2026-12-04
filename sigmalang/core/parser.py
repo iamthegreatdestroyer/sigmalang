@@ -17,7 +17,7 @@ Copyright 2025 - Ryot LLM Project
 import re
 from dataclasses import dataclass
 from enum import Enum, auto
-from typing import Any, Dict, List, Optional, Set, Tuple
+from typing import Any, Dict, List, Optional, Tuple
 
 from .primitives import (
     PRIMITIVE_REGISTRY,
@@ -26,7 +26,6 @@ from .primitives import (
     CommunicationPrimitive,
     EntityPrimitive,
     ExistentialPrimitive,
-    LogicPrimitive,
     MathPrimitive,
     SemanticNode,
     SemanticTree,

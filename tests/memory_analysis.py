@@ -27,7 +27,6 @@ import numpy as np
 import pandas as pd
 import seaborn as sns
 from scipy import stats
-from scipy.optimize import curve_fit
 
 # ============================================================================
 # STATISTICAL TEST FRAMEWORK

@@ -14,7 +14,6 @@ Usage:
   python scripts/auto_fix_tests.py --ci     # CI mode (exit 1 on unfixable)
 """
 
-import os
 import re
 import shutil
 import subprocess

@@ -48,13 +48,11 @@ Usage:
     print(f"Compression: {result['ratio']:.0f}x")
 """
 
-import hashlib
 import logging
-import math
 import struct
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional
 
 import numpy as np
 

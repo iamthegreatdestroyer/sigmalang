@@ -12,7 +12,6 @@ DO NOT EDIT MANUALLY - Regenerate using test_generator.py
 import sys
 from pathlib import Path
 
-import numpy as np
 import pytest
 
 # Add parent to path

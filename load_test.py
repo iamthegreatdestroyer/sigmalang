@@ -19,7 +19,6 @@ Configuration:
     Run time: Configurable
 """
 
-import json
 import random
 import time
 from statistics import mean, stdev

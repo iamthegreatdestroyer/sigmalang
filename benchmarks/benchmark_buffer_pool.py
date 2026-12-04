@@ -14,7 +14,7 @@ Usage:
 import sys
 import time
 import tracemalloc
-from typing import Dict, List, Tuple
+from typing import Dict, List
 
 import numpy as np
 
@@ -22,7 +22,7 @@ import numpy as np
 sys.path.insert(0, '/root/sigmalang')
 
 from sigmalang.core.encoder import SigmaEncoder
-from sigmalang.core.optimizations import FastGlyphEncoder, GlyphBufferPool
+from sigmalang.core.optimizations import GlyphBufferPool
 from sigmalang.core.primitives import SemanticNode, SemanticTree
 
 

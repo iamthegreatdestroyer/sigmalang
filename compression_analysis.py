@@ -13,7 +13,7 @@ sys.path.insert(0, str(sigmalang_root))
 
 from sigmalang.core.encoder import SigmaDecoder, SigmaEncoder  # noqa: E402
 from sigmalang.core.parser import SemanticParser  # noqa: E402
-from sigmalang.core.primitives import ExistentialPrimitive, SemanticNode, SemanticTree  # noqa: E402
+from sigmalang.core.primitives import SemanticNode, SemanticTree  # noqa: E402
 
 # Test code snippets that fail compression ratio
 FAILING_SNIPPETS = [

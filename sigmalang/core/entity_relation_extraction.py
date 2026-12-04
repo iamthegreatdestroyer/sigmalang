@@ -24,7 +24,7 @@ import threading
 from collections import defaultdict
 from dataclasses import dataclass, field
 from enum import Enum, auto
-from typing import Any, Callable, Dict, Iterator, List, Optional, Pattern, Set, Tuple, Union
+from typing import Any, Callable, Dict, List, Optional, Pattern, Set, Tuple, Union
 
 
 class EntityType(Enum):

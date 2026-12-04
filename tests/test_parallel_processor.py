@@ -13,13 +13,10 @@ Copyright 2025 - SigmaLang Project
 """
 
 import asyncio
-import math
 import sys
-import threading
 import time
 from pathlib import Path
-from typing import List
-from unittest.mock import MagicMock, patch
+from unittest.mock import MagicMock
 
 import pytest
 

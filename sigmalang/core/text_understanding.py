@@ -30,8 +30,8 @@ import re
 import threading
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
-from enum import Enum, auto
-from typing import Any, Callable, Dict, List, Optional, Set, Tuple
+from enum import Enum
+from typing import Any, Dict, List, Optional, Set, Tuple
 
 import numpy as np
 

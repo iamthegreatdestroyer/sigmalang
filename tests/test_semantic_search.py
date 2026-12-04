@@ -4,8 +4,6 @@ Test suite for semantic search engine.
 Tests vector indexing, keyword search, hybrid search, and result ranking.
 """
 
-import threading
-import time
 from concurrent.futures import ThreadPoolExecutor
 
 import numpy as np

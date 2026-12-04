@@ -6,7 +6,6 @@ PHASE 0: ΣLANG Interface Contracts - Verification Report
 
 import os
 import re
-import sys
 
 # ============================================================================
 # PHASE 0 VERIFICATION REPORT

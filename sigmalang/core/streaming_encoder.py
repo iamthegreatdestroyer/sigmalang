@@ -35,18 +35,15 @@ import os
 import struct
 import threading
 import time
-from abc import ABC, abstractmethod
+from abc import abstractmethod
 from collections import deque
 from dataclasses import dataclass, field
 from enum import Enum
-from typing import Any, BinaryIO, Dict, Iterator, List, Optional, Tuple
+from typing import BinaryIO, Dict, Iterator, List, Optional, Tuple
 
-import numpy as np
-
-from .encoder import ContextStack, SigmaDecoder, SigmaEncoder, SigmaHashBank
+from .encoder import ContextStack, SigmaEncoder, SigmaHashBank
 from .primitives import (
     PRIMITIVE_REGISTRY,
-    ExistentialPrimitive,
     Glyph,
     GlyphStream,
     GlyphType,

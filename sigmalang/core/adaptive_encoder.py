@@ -18,14 +18,12 @@ Copyright 2025 - Ryot LLM Project
 import logging
 import time
 from dataclasses import dataclass, field
-from enum import Enum
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional
 
 from sigmalang.core.adaptive_compression import (
     AdaptiveCompressionSelector,
     CompressionDecision,
     CompressionStrategy,
-    analyze_data_patterns,
 )
 from sigmalang.core.encoder import SigmaDecoder, SigmaEncoder
 from sigmalang.core.primitives import SemanticTree

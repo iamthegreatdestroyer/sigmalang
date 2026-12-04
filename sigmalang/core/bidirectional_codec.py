@@ -19,12 +19,12 @@ Copyright 2025 - Ryot LLM Project
 import hashlib
 import json
 import logging
-from dataclasses import asdict, dataclass
+from dataclasses import dataclass
 from enum import Enum, auto
 from typing import Any, Dict, List, Optional, Tuple
 
 from sigmalang.core.encoder import SigmaDecoder, SigmaEncoder
-from sigmalang.core.primitives import Glyph, GlyphStream, GlyphType, SemanticNode, SemanticTree
+from sigmalang.core.primitives import GlyphStream, GlyphType, SemanticNode, SemanticTree
 
 logger = logging.getLogger(__name__)
 

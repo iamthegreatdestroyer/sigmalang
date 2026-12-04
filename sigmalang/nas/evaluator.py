@@ -21,10 +21,8 @@ Usage:
 import logging
 import math
 import time
-from dataclasses import dataclass, field
-from typing import Any, Dict, List, Optional, Tuple
-
-import numpy as np
+from dataclasses import dataclass
+from typing import Any, Dict, List, Optional
 
 from sigmalang.nas.search_space import ArchitectureConfig
 

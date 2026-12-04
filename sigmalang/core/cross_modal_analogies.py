@@ -28,16 +28,15 @@ from __future__ import annotations
 import hashlib
 import threading
 import time
-from abc import ABC, abstractmethod
+from abc import abstractmethod
 from collections import defaultdict
 from dataclasses import dataclass, field
 from enum import Enum, auto
-from typing import Any, Callable, Dict, List, Optional, Tuple, Union
+from typing import Any, Callable, Dict, List, Optional, Tuple
 
 import numpy as np
 
 from .transformer_embeddings import (
-    EmbeddingCache,
     EmbeddingConfig,
     TransformerEncoder,
 )

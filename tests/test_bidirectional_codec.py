@@ -35,8 +35,8 @@ from sigmalang.core.bidirectional_codec import (  # noqa: E402
     TreeDiff,
     TreeSnapshot,
 )
-from sigmalang.core.primitives import CodePrimitive, ExistentialPrimitive, SemanticNode, SemanticTree  # noqa: E402
-from tests.conftest import SemanticTreeBuilder, TreeComparator  # noqa: E402
+from sigmalang.core.primitives import ExistentialPrimitive, SemanticNode, SemanticTree  # noqa: E402
+from tests.conftest import SemanticTreeBuilder  # noqa: E402
 
 
 class TestTreeSnapshot:

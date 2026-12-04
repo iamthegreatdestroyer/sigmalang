@@ -13,8 +13,8 @@ Tests cover:
 import threading
 import time
 from datetime import datetime, timedelta
-from typing import Any, List
-from unittest.mock import MagicMock, Mock, patch
+from typing import List
+from unittest.mock import MagicMock, Mock
 
 import pytest
 
@@ -30,7 +30,6 @@ from sigmalang.core.streaming_processor import (
     ListSink,
     MapOperator,
     StreamConfig,
-    StreamOperator,
     StreamPipeline,
     StreamProcessor,
     StreamSink,

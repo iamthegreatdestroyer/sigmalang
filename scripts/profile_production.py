@@ -5,14 +5,12 @@ Automated performance analysis and optimization
 """
 
 import json
-import os
 import sys
-import threading
 import time
 import tracemalloc
 from datetime import datetime
 from pathlib import Path
-from typing import Any, Dict, List
+from typing import Any, List
 
 import psutil
 

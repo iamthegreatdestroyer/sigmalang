@@ -5,8 +5,6 @@ Self-documenting progress tracking and reporting
 """
 
 import json
-import os
-import subprocess
 import sys
 from datetime import datetime
 from pathlib import Path

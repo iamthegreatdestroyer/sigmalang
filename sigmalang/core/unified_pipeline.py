@@ -26,7 +26,7 @@ import json
 import logging
 import threading
 import time
-from abc import ABC, abstractmethod
+from abc import abstractmethod
 from collections import OrderedDict
 from dataclasses import dataclass, field
 from enum import Enum, auto

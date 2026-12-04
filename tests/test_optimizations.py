@@ -5,9 +5,6 @@ Tests for Performance Optimizations
 Validates that optimizations maintain correctness while improving performance.
 """
 
-import time
-
-import numpy as np
 import pytest
 
 from sigmalang.core.optimizations import (
@@ -19,7 +16,7 @@ from sigmalang.core.optimizations import (
     MemoryProfiler,
     PerformanceMetrics,
 )
-from sigmalang.core.primitives import CodePrimitive, ExistentialPrimitive, SemanticNode, SemanticTree
+from sigmalang.core.primitives import CodePrimitive, ExistentialPrimitive, SemanticNode
 
 
 class TestFastPrimitiveCache:

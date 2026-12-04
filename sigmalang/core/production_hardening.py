@@ -14,18 +14,16 @@ Phase 2A.5 Task 5 - Production Hardening
 
 from __future__ import annotations
 
-import asyncio
 import logging
 import signal
 import threading
 import time
-import weakref
 from abc import ABC, abstractmethod
 from collections import deque
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
 from dataclasses import dataclass, field
-from datetime import datetime, timedelta
+from datetime import datetime
 from enum import Enum, auto
 from functools import wraps
 from typing import (

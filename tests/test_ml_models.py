@@ -14,7 +14,7 @@ Tests cover:
 
 import threading
 import time
-from unittest.mock import MagicMock, Mock, patch
+from unittest.mock import MagicMock, Mock
 
 import numpy as np
 import pytest
@@ -22,7 +22,6 @@ import pytest
 from sigmalang.core.ml_models import (
     AdaptiveLearner,
     # Base classes
-    BaseModel,
     EnsembleConfig,
     EnsembleStrategy,
     FeatureConfig,

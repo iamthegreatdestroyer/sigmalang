@@ -42,7 +42,6 @@ import json
 import logging
 import signal
 import sys
-import threading
 import time
 from dataclasses import dataclass, field
 from datetime import datetime, timezone

@@ -11,18 +11,14 @@ Install:
     pip install fastapi uvicorn requests
 """
 
-import asyncio
-import json
 import logging
 import subprocess
 from datetime import datetime
 from pathlib import Path
-from typing import Optional
 
 import requests
-from fastapi import FastAPI, Form, HTTPException, Request
-from fastapi.responses import FileResponse, HTMLResponse, JSONResponse
-from fastapi.staticfiles import StaticFiles
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.responses import HTMLResponse, JSONResponse
 
 logger = logging.getLogger(__name__)
 

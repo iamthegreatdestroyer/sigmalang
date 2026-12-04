@@ -13,7 +13,6 @@ Optimization focus:
 Copyright 2025 - Ryot LLM Project
 """
 
-import struct
 from functools import lru_cache
 from typing import Any, Dict, List, Optional, Tuple
 

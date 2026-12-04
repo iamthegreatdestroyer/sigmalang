@@ -22,7 +22,6 @@ from typing import Any, Dict, List, Optional, Tuple
 import numpy as np
 
 from .optimizations import (
-    FastGlyphEncoder,
     FastPrimitiveCache,
     GlyphBufferPool,
     IncrementalDeltaCompressor,
@@ -33,7 +32,6 @@ from .optimizations import (
 from .primitives import (
     LEARNED_PRIMITIVE_END,
     LEARNED_PRIMITIVE_START,
-    PRIMITIVE_REGISTRY,
     ExistentialPrimitive,
     Glyph,
     GlyphStream,

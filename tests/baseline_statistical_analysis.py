@@ -9,7 +9,7 @@ Comprehensive statistical analysis with hypothesis testing and scaling analysis.
 import json
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Dict, List
+from typing import List
 
 import numpy as np
 from scipy import stats

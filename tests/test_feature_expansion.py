@@ -13,7 +13,7 @@ Run with: python -m pytest tests/test_feature_expansion.py -v
 import json
 import tempfile
 from pathlib import Path
-from typing import Dict, List
+from typing import List
 
 import numpy as np
 import pytest
@@ -26,7 +26,6 @@ from sigmalang.core.feature_expansion import (
     PatternObservation,
     PatternObserver,
     Relation,
-    SemanticSearchResult,
     SemanticVectorSpace,
 )
 

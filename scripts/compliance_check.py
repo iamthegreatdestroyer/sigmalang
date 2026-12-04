@@ -5,12 +5,11 @@ Automated SOC2 and GDPR compliance checking
 """
 
 import json
-import os
 import re
 import sys
 from datetime import datetime
 from pathlib import Path
-from typing import Any, Dict, List
+from typing import Any, List
 
 
 class ComplianceValidator:

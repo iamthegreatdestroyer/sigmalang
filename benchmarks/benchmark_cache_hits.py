@@ -3,8 +3,8 @@
 
 import time
 
-from sigmalang.core.encoder import SigmaDecoder, SigmaEncoder
-from sigmalang.core.primitives import CodePrimitive, ExistentialPrimitive, SemanticNode, SemanticTree
+from sigmalang.core.encoder import SigmaEncoder
+from sigmalang.core.primitives import CodePrimitive, SemanticNode, SemanticTree
 
 
 def create_repeated_pattern_tree(pattern_size: int, repetitions: int) -> SemanticTree:

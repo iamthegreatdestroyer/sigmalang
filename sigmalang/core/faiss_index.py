@@ -33,14 +33,13 @@ Usage:
     D, I = index.search(query_embedding, k=5)
 """
 
-import hashlib
 import logging
 import math
 import time
 from abc import ABC, abstractmethod
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from enum import Enum, auto
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Dict, List, Optional, Tuple
 
 import numpy as np
 

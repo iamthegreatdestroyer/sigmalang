@@ -26,7 +26,6 @@ from .types import (
     CodebookState,
     CompressionQuality,
     CompressionStatistics,
-    DecodedContext,
     DecodingResult,
     EncodedGlyph,
     EncodingMode,

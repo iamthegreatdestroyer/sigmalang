@@ -10,7 +10,6 @@ Tests verify:
 """
 
 import os
-import random
 import tempfile
 import time
 import unittest

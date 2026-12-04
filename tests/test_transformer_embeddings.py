@@ -9,11 +9,9 @@ This test suite covers:
 - TransformerEmbeddings unified interface
 """
 
-import hashlib
-import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
-from unittest.mock import MagicMock, Mock, patch
+from unittest.mock import MagicMock, Mock
 
 import numpy as np
 import pytest
@@ -22,7 +20,6 @@ from sigmalang.core.transformer_embeddings import (
     # Module-level flag
     SENTENCE_TRANSFORMERS_AVAILABLE,
     # Encoders
-    BaseEncoder,
     # Cache
     EmbeddingCache,
     # Dataclasses

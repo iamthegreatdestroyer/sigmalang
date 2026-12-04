@@ -18,16 +18,13 @@ Total Tests: 40+
 Coverage Target: >90%
 """
 
-import json
 import time
 from pathlib import Path
-from typing import List
-from unittest.mock import MagicMock, Mock, patch
+from unittest.mock import MagicMock, Mock
 
 import pytest
 
 from sigmalang.core.advanced_analogy_patterns import (
-    AnalogyCacheManager,
     AnalogyCachingLayer,
     AnalogyChainingEngine,
     CacheStatistics,

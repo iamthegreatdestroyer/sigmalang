@@ -26,17 +26,16 @@ Copyright 2025 - Ryot LLM Project
 """
 
 import json
-import time
 from collections import deque
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Tuple, Union
+from typing import Any, Dict, List, Optional, Union
 
 import numpy as np
 
 from .core.encoder import SigmaDecoder, SigmaEncoder
-from .core.parser import SemanticParser, SemanticTreePrinter
-from .core.primitives import ExistentialPrimitive, SemanticNode, SemanticTree
+from .core.parser import SemanticParser
+from .core.primitives import SemanticNode, SemanticTree
 from .training.codebook import CodebookTrainer, LearnedCodebook, TrainingConfig
 
 # ============================================================================

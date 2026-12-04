@@ -17,7 +17,7 @@ Copyright 2025 - Ryot LLM Project
 
 import sys
 from pathlib import Path
-from typing import List, Tuple
+from typing import List
 
 import numpy as np
 import pytest
@@ -31,7 +31,6 @@ sys.path.insert(0, str(sigmalang_root.parent))
 from sigmalang.core.encoder import SigmaDecoder, SigmaEncoder  # noqa: E402
 from sigmalang.core.parser import SemanticParser  # noqa: E402
 from sigmalang.core.primitives import (  # noqa: E402
-    PRIMITIVE_REGISTRY,
     ActionPrimitive,
     CodePrimitive,
     EntityPrimitive,

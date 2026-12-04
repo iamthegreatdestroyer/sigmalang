@@ -18,7 +18,6 @@ Note: This file shows both CLI command examples and their Python equivalents.
 import json
 import subprocess
 import sys
-from typing import Optional
 
 
 def run_cli_command(args: list[str], capture_output: bool = True) -> tuple[int, str, str]:

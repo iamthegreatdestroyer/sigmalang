@@ -5,7 +5,6 @@ Simulates the Phase 1 deployment steps for Windows environment
 """
 
 import json
-import os
 import sys
 import time
 from datetime import datetime

@@ -7,7 +7,6 @@ Demonstrates how to interact with the ΣLANG REST API.
 """
 
 import json
-import sys
 
 # Try to import requests, use urllib as fallback
 try:

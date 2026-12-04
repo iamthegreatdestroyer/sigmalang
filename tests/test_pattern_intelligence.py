@@ -19,7 +19,6 @@ import numpy as np
 import pytest
 
 from sigmalang.core.pattern_intelligence import (
-    MethodPrediction,
     MethodPredictor,
     PatternWeight,
     ThresholdLearner,

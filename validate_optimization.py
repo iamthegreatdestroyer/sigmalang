@@ -13,7 +13,7 @@ Measures:
 import json
 import sys
 import time
-from typing import Dict, List
+from typing import Dict
 
 sys.path.insert(0, 'c:\\Users\\sgbil\\sigmalang')
 

@@ -12,13 +12,12 @@ Features:
 - Coverage-driven test expansion
 """
 
-import ast
 import inspect
 import sys
 import textwrap
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Callable, Dict, List, get_type_hints
+from typing import Any, Callable, Dict, List
 
 # Add parent to path
 sigmalang_root = Path(__file__).parent.parent.parent

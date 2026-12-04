@@ -4,8 +4,6 @@ Tests for Phase 3 Task 2: CLI Interface
 Comprehensive test suite for the ΣLANG command-line interface.
 """
 
-import json
-import os
 import tempfile
 from dataclasses import dataclass
 from pathlib import Path

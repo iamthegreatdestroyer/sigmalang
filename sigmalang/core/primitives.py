@@ -13,7 +13,7 @@ Copyright 2025 - Ryot LLM Project
 """
 
 from dataclasses import dataclass, field
-from enum import IntEnum, auto
+from enum import IntEnum
 from typing import Any, Dict, List, Optional, Set, Tuple
 
 import numpy as np

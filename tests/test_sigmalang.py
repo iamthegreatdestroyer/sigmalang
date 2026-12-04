@@ -12,7 +12,6 @@ Or directly: python tests/test_sigmalang.py
 Copyright 2025 - Ryot LLM Project
 """
 
-import json
 import sys
 import tempfile
 import unittest
@@ -23,10 +22,9 @@ sigmalang_root = Path(__file__).parent.parent
 sys.path.insert(0, str(sigmalang_root.parent))
 
 from sigmalang.core.encoder import SigmaDecoder, SigmaEncoder, SigmaHashBank  # noqa: E402
-from sigmalang.core.parser import SemanticParser, SemanticTreePrinter  # noqa: E402
+from sigmalang.core.parser import SemanticParser  # noqa: E402
 from sigmalang.core.primitives import (  # noqa: E402
     PRIMITIVE_REGISTRY,
-    ActionPrimitive,
     CodePrimitive,
     ExistentialPrimitive,
     Glyph,
@@ -39,7 +37,6 @@ from sigmalang.ryot_integration import RyotInputProcessor, SigmaLangPipeline, cr
 from sigmalang.training.codebook import (  # noqa: E402
     CodebookTrainer,
     LearnedCodebook,
-    PatternExtractor,
     TrainingConfig,
     TrainingCorpusBuilder,
 )

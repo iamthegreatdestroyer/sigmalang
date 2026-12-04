@@ -33,7 +33,6 @@ from sigmalang.core.config import (
     env_list,
     # Functions
     get_config,
-    get_secrets,
     load_config_file,
     merge_configs,
     reset_config,

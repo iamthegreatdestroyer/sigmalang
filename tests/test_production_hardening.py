@@ -11,7 +11,7 @@ import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
-from unittest.mock import MagicMock, Mock, patch
+from unittest.mock import MagicMock, Mock
 
 import pytest
 
@@ -28,7 +28,6 @@ from sigmalang.core.production_hardening import (
     # Enums
     CircuitState,
     GracefulShutdown,
-    HealthChecker,
     HealthCheckRegistry,
     HealthCheckResult,
     HealthStatus,

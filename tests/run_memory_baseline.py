@@ -23,7 +23,6 @@ import gc
 import json
 import os
 import sys
-import tempfile
 import time
 import tracemalloc
 from collections import defaultdict
@@ -39,7 +38,7 @@ import psutil
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from sigmalang.core.encoder import SigmaEncoder
-from sigmalang.core.primitives import CodePrimitive, ExistentialPrimitive, SemanticNode, SemanticTree
+from sigmalang.core.primitives import CodePrimitive, SemanticNode, SemanticTree
 
 # ============================================================================
 # CONFIGURATION

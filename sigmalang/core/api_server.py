@@ -4,12 +4,10 @@
 Production-ready FastAPI server exposing all ΣLANG capabilities.
 """
 
-import asyncio
-import logging
 import time
-from dataclasses import asdict, dataclass, field
+from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from typing import Any, Dict, List, Optional, Union
+from typing import Any, Dict, List, Optional
 
 import numpy as np
 
@@ -20,7 +18,6 @@ from .api_models import (
     AnalogyResponse,
     AnalogySolution,
     AnalogyType,
-    BatchRequest,
     BatchResponse,
     BatchResult,
     DecodeRequest,
@@ -49,14 +46,13 @@ from .api_models import (
 )
 
 # Core imports
-from .config import FeatureFlags, SigmalangConfig, get_config
+from .config import SigmalangConfig, get_config
 from .monitoring import (
     ANALOGY_COUNT,
     ANALOGY_LATENCY,
     ENCODE_COUNT,
     ENCODE_LATENCY,
     ERROR_COUNT,
-    REQUEST_COUNT,
     REQUEST_IN_PROGRESS,
     REQUEST_LATENCY,
     SEARCH_COUNT,

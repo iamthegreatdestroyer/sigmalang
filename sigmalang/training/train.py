@@ -19,10 +19,9 @@ Copyright 2025 - Ryot LLM Project
 """
 
 import argparse
-import json
 import sys
 from pathlib import Path
-from typing import List, Tuple
+from typing import List
 
 # Add parent to path for imports
 sys.path.insert(0, str(Path(__file__).parent.parent))
@@ -31,7 +30,7 @@ from training.codebook import CodebookTrainer, LearnedCodebook, TrainingConfig, 
 
 from sigmalang.core.encoder import SigmaDecoder, SigmaEncoder
 from sigmalang.core.parser import SemanticParser
-from sigmalang.core.primitives import ExistentialPrimitive, SemanticNode, SemanticTree
+from sigmalang.core.primitives import SemanticNode, SemanticTree
 
 # ============================================================================
 # SAMPLE TRAINING DATA

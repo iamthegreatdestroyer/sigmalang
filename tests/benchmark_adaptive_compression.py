@@ -17,7 +17,7 @@ import statistics
 import sys
 import time
 from pathlib import Path
-from typing import Any, Dict, List, Tuple
+from typing import Any, Dict, List
 
 # Add project to path
 sigmalang_root = Path(__file__).parent.parent
@@ -29,7 +29,6 @@ from sigmalang.core.adaptive_compression import (  # noqa: E402
     DataCharacteristics,
     EntropyAnalyzer,
     PatternDetector,
-    analyze_data_patterns,
 )
 from sigmalang.core.adaptive_encoder import AdaptiveEncoder  # noqa: E402
 from sigmalang.core.parser import SemanticParser  # noqa: E402

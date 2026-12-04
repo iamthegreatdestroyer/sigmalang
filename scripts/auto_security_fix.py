@@ -7,7 +7,6 @@ AI-powered security remediation with zero human intervention
 import io
 import json
 import os
-import re
 import subprocess
 import sys
 from pathlib import Path
@@ -20,9 +19,8 @@ if sys.platform == 'win32':
         os.system('chcp 65001 > nul 2>&1')
     except Exception:
         pass
-import shutil
 from datetime import datetime
-from typing import Any, Dict, List, Tuple
+from typing import Any, Dict, List
 
 
 class AutonomousSecurityFixer:

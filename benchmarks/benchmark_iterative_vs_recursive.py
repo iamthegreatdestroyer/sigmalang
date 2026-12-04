@@ -4,7 +4,7 @@
 import statistics
 import time
 
-from sigmalang.core.encoder import SigmaDecoder, SigmaEncoder
+from sigmalang.core.encoder import SigmaEncoder
 from sigmalang.core.primitives import CodePrimitive, ExistentialPrimitive, SemanticNode, SemanticTree
 
 

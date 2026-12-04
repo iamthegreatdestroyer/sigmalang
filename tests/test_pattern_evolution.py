@@ -7,9 +7,8 @@ Tests cover:
 - EmergentPatternDiscoverer: Novelty and utility-based pattern discovery
 """
 
-from typing import Any, Dict, List
+from typing import Any, Dict
 
-import numpy as np
 import pytest
 
 from sigmalang.core.pattern_evolution import (

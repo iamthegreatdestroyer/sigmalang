@@ -2,8 +2,6 @@
 
 from unittest.mock import patch
 
-import pytest
-
 from sigmalang.core.config import RateLimitConfig
 from sigmalang.core.rate_limiter import RateLimiter
 

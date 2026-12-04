@@ -25,8 +25,8 @@ License: AGPLv3 / Commercial Dual License
 import json
 import time
 from pathlib import Path
-from typing import List, Set, Tuple
-from unittest.mock import MagicMock, Mock, patch
+from typing import List, Set
+from unittest.mock import MagicMock, Mock
 
 import numpy as np
 import pytest

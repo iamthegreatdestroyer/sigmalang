@@ -20,9 +20,7 @@ Scenarios:
 
 import argparse
 import logging
-import os
 import random
-import signal
 import string
 import sys
 import threading
@@ -30,7 +28,7 @@ import time
 from dataclasses import dataclass
 from enum import Enum
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, List, Optional
 
 # Add parent to path
 sigmalang_root = Path(__file__).parent.parent

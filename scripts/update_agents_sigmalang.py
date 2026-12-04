@@ -3,7 +3,6 @@ Batch update all Copilot agents with SigmaLang integration section.
 Phase 5 Task 5.4 - Adds standardized ΣLANG capability awareness to all agents.
 """
 
-import re
 from pathlib import Path
 
 AGENTS_DIR = Path(__file__).parent.parent / ".github" / "agents"

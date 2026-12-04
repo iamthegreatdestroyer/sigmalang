@@ -18,12 +18,11 @@ Copyright 2025 - Ryot LLM Project
 
 import logging
 import math
-import struct
 import time
 from collections import Counter
 from dataclasses import dataclass, field
 from enum import Enum, auto
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Tuple
 
 logger = logging.getLogger(__name__)
 

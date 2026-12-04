@@ -9,7 +9,7 @@ Lightweight, quick analysis for optimization decisions.
 import sys
 import time
 import tracemalloc
-from typing import Dict, List
+from typing import Dict
 
 sys.path.insert(0, 'c:\\Users\\sgbil\\sigmalang')
 

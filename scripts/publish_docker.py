@@ -12,7 +12,6 @@ Usage:
 """
 
 import argparse
-import os
 import subprocess
 import sys
 import time

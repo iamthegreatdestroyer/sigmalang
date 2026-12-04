@@ -17,16 +17,15 @@ Test Coverage:
 """
 
 import sys
-import json
 import pytest
 from pathlib import Path
-from typing import Dict, Any
+from typing import Any
 
 # Add parent to path
 sigmalang_root = Path(__file__).parent.parent.parent
 sys.path.insert(0, str(sigmalang_root))
 
-from sigmalang.core.api_server import create_api, SigmalangAPI
+from sigmalang.core.api_server import create_api
 from sigmalang.core.config import reset_config
 
 

@@ -8,7 +8,6 @@ Creates three publication-quality plots showing Phase 4A.2 baseline characterist
 import json
 from pathlib import Path
 
-import matplotlib.patches as mpatches
 import matplotlib.pyplot as plt
 import numpy as np
 from scipy import stats

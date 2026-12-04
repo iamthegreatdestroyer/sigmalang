@@ -2,9 +2,6 @@
 Tests for cross-modal analogies module.
 """
 
-import hashlib
-import threading
-import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import numpy as np

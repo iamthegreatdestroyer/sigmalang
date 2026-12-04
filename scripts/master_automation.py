@@ -20,13 +20,12 @@ import io
 import json
 import logging
 import os
-import subprocess
 import sys
 from dataclasses import dataclass, field
-from datetime import datetime, timedelta
+from datetime import datetime
 from enum import Enum
 from pathlib import Path
-from typing import Any, Callable, Dict, List, Optional
+from typing import Any, Dict, List, Optional
 
 # Fix Windows console Unicode encoding
 if sys.platform == 'win32':

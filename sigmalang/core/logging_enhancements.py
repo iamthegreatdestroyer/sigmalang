@@ -9,11 +9,10 @@ Enhancements to the existing StructuredLogger:
 """
 
 import re
-import threading
 import uuid
 from contextvars import ContextVar
 from functools import wraps
-from typing import Any, Dict, List, Optional, Set
+from typing import Any, Dict, List, Optional
 
 # Context variables for async-safe request tracking
 REQUEST_ID: ContextVar[Optional[str]] = ContextVar('request_id', default=None)

@@ -6,7 +6,7 @@ Comprehensive test suite for metrics, health checks, logging, and tracing.
 
 import threading
 import time
-from unittest.mock import MagicMock, patch
+from unittest.mock import patch
 
 import pytest
 
@@ -26,7 +26,6 @@ from sigmalang.core.monitoring import (
     MetricsRegistry,
     # Metric types
     MetricType,
-    MetricValue,
     # Tracing
     Span,
     # Logging

@@ -4,11 +4,9 @@ optimization strategies (entropy, PQ, prompt compression, NAS evaluation).
 """
 
 import numpy as np
-import pytest
 
 from sigmalang.core.entropy_estimator import (
     EntropyAnalyzer,
-    first_order_entropy,
     zeroth_order_entropy,
 )
 from sigmalang.core.pq_codebook import PQConfig, ProductQuantizer

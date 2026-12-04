@@ -14,7 +14,6 @@ This module sets up:
 Copyright 2025 - Ryot LLM Project
 """
 
-import json
 import sys
 from dataclasses import dataclass
 from pathlib import Path
@@ -35,7 +34,6 @@ from sigmalang.core.primitives import (  # noqa: E402
     CodePrimitive,
     EntityPrimitive,
     ExistentialPrimitive,
-    Glyph,
     GlyphStream,
     GlyphType,
     SemanticNode,

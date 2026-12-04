@@ -6,10 +6,9 @@ Click-based CLI for encoding, decoding, analogies, search, and server operations
 
 import json
 import sys
-import time
 from dataclasses import asdict
 from pathlib import Path
-from typing import List, Optional, TextIO
+from typing import Optional, TextIO
 
 import click
 import numpy as np

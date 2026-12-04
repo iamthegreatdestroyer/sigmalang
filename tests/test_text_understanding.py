@@ -4,11 +4,7 @@ Test suite for text understanding pipeline.
 Tests document processing, chunking, summarization, and semantic analysis.
 """
 
-import threading
 from concurrent.futures import ThreadPoolExecutor
-
-import numpy as np
-import pytest
 
 from sigmalang.core.text_understanding import (
     ChunkConfig,

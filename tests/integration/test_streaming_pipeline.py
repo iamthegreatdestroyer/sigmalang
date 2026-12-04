@@ -14,8 +14,6 @@ Test Coverage:
 - Error recovery during streaming
 """
 
-import os
-import random
 import sys
 import tempfile
 import time

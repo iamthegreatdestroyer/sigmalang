@@ -30,15 +30,14 @@ Example:
 from __future__ import annotations
 
 import hashlib
-import heapq
 import math
 import re
 import threading
 import time
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
-from enum import Enum, auto
-from typing import Any, Callable, Dict, Generic, Iterator, List, Optional, Set, Tuple, TypeVar, Union
+from enum import Enum
+from typing import Any, Dict, Generic, Iterator, List, Optional, Set, Tuple, TypeVar, Union
 
 import numpy as np
 

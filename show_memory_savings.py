@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Quick memory benchmark display"""
-from sigmalang.core.streaming_encoder import estimate_memory_usage, get_optimal_chunk_size, get_streaming_vs_full_memory
+from sigmalang.core.streaming_encoder import estimate_memory_usage, get_optimal_chunk_size
 
 print("=" * 80)
 print("STREAMING ENCODER - MEMORY EFFICIENCY DEMONSTRATION")

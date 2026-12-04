@@ -5,10 +5,8 @@ Automated security scanning and vulnerability assessment
 """
 
 import json
-import os
 import subprocess
 import sys
-import time
 from datetime import datetime
 from pathlib import Path
 from typing import Any, Dict, List

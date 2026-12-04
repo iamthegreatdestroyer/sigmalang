@@ -6,7 +6,6 @@ and consensus protocol.
 """
 
 import numpy as np
-import pytest
 
 from sigmalang.federation.aggregation_server import AggregationServer
 from sigmalang.federation.client import FederationClient, LocalCodebook

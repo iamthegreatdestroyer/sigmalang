@@ -10,7 +10,6 @@ from sigmalang.core.kv_quantization import (
     MixedPrecisionKVCache,
     MixedPrecisionResult,
     Precision,
-    QuantizationResult,
 )
 
 

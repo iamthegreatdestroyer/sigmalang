@@ -12,7 +12,6 @@ Performance Targets:
 - Throughput > 200 req/s
 """
 
-import json
 import logging
 import random
 

@@ -15,11 +15,9 @@ Features:
 import random
 import string
 import sys
-import traceback
-from dataclasses import dataclass, field
-from datetime import datetime
+from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Callable, Dict, List, Optional
+from typing import Any, Dict, List, Optional
 
 # Add parent to path
 sigmalang_root = Path(__file__).parent.parent

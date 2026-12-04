@@ -14,14 +14,13 @@ Output:
 
 import gc
 import json
-import os
 import sys
 import time
 import tracemalloc
 from dataclasses import asdict, dataclass
 from datetime import datetime
 from pathlib import Path
-from typing import Dict, List, Optional
+from typing import Dict, List
 
 import numpy as np
 import psutil
